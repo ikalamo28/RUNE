@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+.carrier{
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    padding-bottom: 20px;  
+}
+.logo{
+    width: 220px;
+    padding-left: 3vw;  
+}
+.main-logo{
+    display: flex;
+}
+.contact-img{
+    display: flex;
+    width: 20px;
+    height: 20px;
+}
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-left: 300px;
+}
+.links a{
+    color: black;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+}
+.new{
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    padding-left: 250px;
+    gap: 10px;
+}
+.hole-box{
+    display: flex;
+    padding-top: 30px;
+    gap: 250px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    padding-left: 35px;
+    gap: 50px;
+}
+.small-box{
+    display: flex;
+    gap: 10px;
+}
+.box-img{
+    display: flex;
+    height: 250px;
+}
+.star-img{
+    height: 24px;
+    width: 24px;
+}
+.cart{
+    padding-top: 100px;
+    padding-left: 35px;
+}
+.cart h1{
+    font-size: 46px;
+    font-weight: 500;
+}
+.food h5{
+    font-size: 35px;
+    font-weight: 500;
+}
+.food p{
+    font-size: 24px;
+    font-weight: 500;
+}
+.star{
+    display: flex;
+    gap: 20px;
+}
+.star p{
+    color: #FFC700;
+}
+.items{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.food{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.bb{
+    width: 20px;
+    color: #1E9658;
+    background-color: white;
+    border: solid #1E9658 2px;
+    font-weight: 900;
+    font-size: 15px;
+}
+.akara-img{
+    display: flex;
+    height: 260px;
+}
+.new-box{
+    display: flex;
+    padding-left: 35px;
+    padding-top: 40px;
+    gap: 380px;
+}
+.kit{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.light p{
+    color: #FFC700;
+}
+.light{
+    display: flex;
+    padding-top: 75px;
+    gap: 20px;
+}
+.first-box{
+    display: flex;
+    padding-left: 35px;
+    padding-top: 40px;
+    gap: 400px;
+}
+.second-box{
+    display: flex;
+    padding-left: 35px;
+    padding-top: 40px;
+    gap: 330px;
+} 
+section{
+    padding-left: 35px;
+    padding-top: 150px;
+} 
+.classic{
+    display: flex;
+    flex-direction: column;
+    border: solid #1E9658 2px;
+    background-color: #1E9658;
+    width: 1275px;
+    height: 400px;
+    gap: 40px;
+    padding-top: 20px;
+}  
+.arrow{
+    width: 20px;
+    height: 19px;
+}
+.sub, .delivery, .total{
+    display: flex;
+    color: white;
+    font-size: 30px;
+    font-weight: 500;
+    padding-left: 30px;
+}
+.check{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    width: 320px;
+    height: 60px;
+    border: none;
+    font-size: 25px;
+    font-weight: 500;
+    gap: 40px;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+}
+.sub{
+    gap: 950px;
+}
+.delivery{
+    gap: 965px;
+}
+.total{
+    gap: 1010px;
+}
+footer{
+    display:flex;
+    gap:150px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    /* border: solid red 3px; */
+    padding-left: 150px
+}
+.nav-1 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-2 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-3 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-4 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-1,
+.nav-2,
+.nav-3,
+.nav-4 p{
+    color: rgba(71, 69, 69, 0.712);
+    font-weight: 500;
+}
+.team-3{
+    display: flex;
+}
+.follow{
+    padding-bottom: 10px;
+}
+.nav-1,
+.nav-3,
+.nav-2,
+.nav-4{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.last-img{
+    display: flex;
+    gap: 15px;
+    height: 18px;
+}
+.youtube{
+    height: 13px;
+}
+.team-1{
+    display: flex;
+    height: 15px;
+}
+.update{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.tell{
+    padding-right: 15px;
+}

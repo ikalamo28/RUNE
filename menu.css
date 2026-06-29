@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+.carrier{
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    padding-bottom: 20px;  
+}
+.logo{
+    width: 220px;
+    padding-left: 3vw;  
+}
+.main-logo{
+    display: flex;
+}
+.contact-img{
+    display: flex;
+    width: 20px;
+    height: 20px;
+}
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-left: 300px;
+}
+.links a{
+    color: black;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+}
+.new{
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    padding-left: 250px;
+    gap: 10px;
+}
+.de-menu h1{
+    display: flex;
+    color: #1E9658;
+    font-weight: 600;
+    padding-left: 35px;
+    padding-top: 20px;
+}
+.special p{
+    padding-left: 35px;
+    padding-top: 50px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.real-1,
+.real-2,
+.real-3{
+    display: flex;
+    width: 420px;
+}
+.mini-man{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+.master-1{
+    display: flex;
+    gap: 160px;
+    padding-top: 10px;
+}
+.buton{
+    border: none;
+    background-color: #1E9658;
+    width: 160px;
+    height: 48px;
+    color: white;
+}
+.don{
+    color: #1E9658;
+    font-weight: 500;
+}
+.number{
+    color: black;
+    font-weight: 700;
+    font-size: 25px;
+}
+.master-2{
+    display: flex;
+    gap: 135px;
+    padding-top: 10px;
+}
+.nakia{
+    color: #1E9658;
+    font-weight: 500;
+}
+.master-3{
+    display: flex;
+    gap: 180px;
+    padding-top: 10px;
+}
+.gul{
+   color: #1E9658;
+    font-weight: 500; 
+}
+.omini{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding-top: 50px;
+}
+.master-4{
+    display: flex;
+    gap: 153px;
+    padding-top: 10px;
+}
+.master-5{
+    display: flex;
+    gap: 145px;
+    padding-top: 10px;
+}
+.master-6{
+    display: flex;
+    gap: 165px;
+    padding-top: 10px;
+}
+.tunwo,
+.rouge,
+.shuk{
+    color: #1E9658;
+    font-weight: 500;
+}
+.app p{
+    padding-left: 35px;
+    padding-top: 50px;
+    font-weight: 500;
+    font-size: 25px;
+}
+.omini-man{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding-top: 30px;
+}
+.master-7{
+    display: flex;
+    gap: 165px;
+    padding-top: 10px;
+}
+.master-8{
+    display: flex;
+    gap: 95px;
+    padding-top: 10px;
+}
+.master-9{
+    display:flex;
+    gap: 155px;
+    padding-top: 10px;
+}
+.small,
+.peanut,
+.chips{
+    color: #1E9658;
+    font-weight: 500;
+}
+.small-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding-top: 30px;
+}
+.chin,
+.akara,
+.crisp{
+    color: #1E9658;
+    font-weight: 500;
+}
+.master-10{
+    display: flex;
+    gap: 170px;
+    padding-top: 10px;
+}
+.master-11{
+    display: flex;
+    gap: 128px;
+    padding-top: 10px;
+}
+.master-12{
+    display: flex;
+    gap: 168px;
+    padding-top: 10px;
+}
+.vegan-container{
+    padding-left: 35px;
+    padding-top: 50px;
+    font-weight: 500;
+    font-size: 25px;
+}
+.rollercoster{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding-top: 30px;
+}
+.waffle,
+.almond,
+.fudge{
+    color: #1E9658;
+    font-weight: 500;
+}
+.master-13{
+    display: flex;
+    gap: 109px;
+    padding-top: 10px;
+}
+.master-14{
+    display: flex;
+    gap: 48px;
+    padding-top: 10px;
+}
+.master-15{
+    display: flex;
+    gap: 27px;
+    padding-top: 10px;
+}
+.small-coster{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding-top: 30px;
+}
+.coconut,
+.mango,
+.masa{
+    color: #1E9658;
+    font-weight: 500;  
+}
+.master-16{
+    display: flex;
+    gap: 130px;
+    padding-top: 10px;
+}
+.master-17{
+    display: flex;
+    gap: 85px;
+    padding-top: 10px;
+}
+.master-18{
+    display: flex;
+    gap: 170px;
+    padding-top: 10px;
+}
+.final{
+    display: flex;
+    gap: 50px;
+    border: solid #1E9658 1px;
+    background-color: #1E9658;
+    color: white;
+    width: 400px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.hold-final{
+    padding-top: 100px;
+    padding-bottom: 200px;
+    padding-left: 30px;
+}
+.last-image{
+    display: flex;
+    height: 15px;
+    color: white;
+}

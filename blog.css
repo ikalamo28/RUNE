@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+.carrier{
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    padding-bottom: 20px;  
+}
+.logo{
+    width: 220px;
+    padding-left: 3vw;  
+}
+.main-logo{
+    display: flex;
+}
+.contact-img{
+    display: flex;
+    width: 20px;
+    height: 20px;
+}
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-left: 300px;
+}
+.links a{
+    color: black;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+}
+.new{
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    padding-left: 250px;
+    gap: 10px;
+}
+main{
+    background-image: url(nigeria-coconut.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 694px;
+}
+.the-start{
+    display: flex;
+    border: solid white 1px;
+    background-color: white;
+    width: 500px;
+    height: 360px;
+}
+.recent-con h1{
+    font-size: 18px;
+}
+.easy p{
+    font-size: 13px;
+    font-weight: 600;
+    color: #313131e7;
+}
+.louisa{
+    width: 60px;
+    height: 60px;
+}
+.save-img{
+    width: 40px;
+    height: 40px;
+}
+.holder{
+    padding-top: 180px;
+    padding-left: 40px;
+}
+.moje{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-top: 80px;
+}
+.mini-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 30px;
+    padding-top: 40px;
+}
+.view-1{
+    display: flex;
+    flex-direction: column;
+}
+.lou-m{
+    font-size: 17px;
+    font-weight: 700;
+}
+.check{
+    display: flex;
+    gap: 180px;
+}
+.love{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.love-img{
+    width: 20px;
+    height: 20px;
+}
+.new-sub{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid #1E9658 1px;
+    background-color: #1E9658;
+    width: 980px;
+    height: 70px;
+    gap: 550px;
+}
+.cover{
+    padding-top: 50px;
+    padding-bottom: 100px;
+    padding-left: 40px;
+}
+.ball{
+    display: flex;
+}
+.ball input, button{
+    height: 40px;
+    border: none;
+}
+.sub button{
+    width: 100px;
+    background-color: black;
+    color: white;
+}
+.email input{
+    background-color: white;
+    padding-left: 10px;
+}
+.news p{
+    color: white;
+    font-weight: 500;
+}
+.brittle{
+    display: flex;
+    /* width: 430px; */
+    height: 400px; 
+}
+.egusi{
+    width: 413px;
+}
+.May h1{
+    font-size: 28px;
+    font-weight: 700;
+}
+.lead p{
+    font-weight: 500;
+    font-size: 15px;
+}
+.read button{
+    background-color: #1E9658;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+.arrow{
+    width: 16px;
+    height: 15.5px;
+}
+.read{
+    display: flex;
+    align-items: center;
+}
+.lead{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.read{
+    padding-left: 300px;
+}
+.may{
+    padding-top: 10px;
+}
+.track-star{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+footer{
+    display:flex;
+    gap:150px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    /* border: solid red 3px; */
+    padding-left: 150px
+}
+.nav-1 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-2 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-3 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-4 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: 700;
+}
+.nav-1,
+.nav-2,
+.nav-3,
+.nav-4 p{
+    color: rgba(71, 69, 69, 0.712);
+    font-weight: 500;
+}
+.team-3{
+    display: flex;
+}
+.follow{
+    padding-bottom: 10px;
+}
+.nav-1,
+.nav-3,
+.nav-2,
+.nav-4{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.last-img{
+    display: flex;
+    gap: 15px;
+    height: 18px;
+}
+.youtube{
+    height: 13px;
+}
+.team-1{
+    display: flex;
+    height: 15px;
+}
+.update{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.tell{
+    padding-right: 15px;
+}
+.email ::placeholder{
+    color: #1E9658;
+}
